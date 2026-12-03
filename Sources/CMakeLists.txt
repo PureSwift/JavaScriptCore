@@ -1,0 +1,5 @@
+javascriptcore_add_c_module(CJavaScriptCore ${JAVASCRIPTCORE_PKG_CONFIG})
+
+javascriptcore_add_library(JavaScriptCoreSwift)
+target_link_libraries(JavaScriptCoreSwift PUBLIC
+  CJavaScriptCore)
